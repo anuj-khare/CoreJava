@@ -1,4 +1,4 @@
-package MultiThreading;
+package MultiThreading.v1;
 
 class Counter{
     private int count = 0;

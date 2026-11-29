@@ -1,4 +1,4 @@
-package MultiThreading;
+package MultiThreading.v1;
 
 class SynchronizedCounter {
     private int count = 0;

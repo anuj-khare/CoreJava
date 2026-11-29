@@ -1,4 +1,4 @@
-package MultiThreading;
+package MultiThreading.v1;
 
 public class TestBedMultiThreading {
     public static void main(String[] args) throws InterruptedException {
